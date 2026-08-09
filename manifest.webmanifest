@@ -1,0 +1,17 @@
+{
+  "name": "NeoPilot Enfermagem",
+  "short_name": "NeoPilot",
+  "description": "Copiloto local para plantão neonatal, evolução, manual, checklists e escala.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#07164a",
+  "theme_color": "#07164a",
+  "lang": "pt-BR",
+  "icons": [
+    {"src":"./icons/android/launchericon-144x144.png","sizes":"144x144","type":"image/png"},
+    {"src":"./icons/android/launchericon-192x192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"./icons/android/launchericon-512x512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
